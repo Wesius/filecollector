@@ -1,0 +1,22 @@
+[package]
+name = "filecollector"
+version = "0.1.0"
+edition = "2024"
+authors = ["Wes Griffin <wesgriffin.dev@gmail.com>"]
+description = "Collect file paths and contents across roots with filtering, Git-aware changed-only mode, and Rust test section stripping."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/wesius/filecollector"
+homepage = "https://github.com/wesius/filecollector"
+documentation = "https://docs.rs/filecollector"
+keywords = ["files", "collector", "git", "cli", "rust"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+pathdiff = "0.2"
+walkdir = "2.5"
+
+[package.metadata.docs.rs]
+all-features = true
